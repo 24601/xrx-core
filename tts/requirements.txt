@@ -1,6 +1,6 @@
 fastapi==0.111.1
 uvicorn==0.30.1
-requests==2.32.3
+requests==2.32.4
 deepgram-sdk==3.4.0
 openai==1.36.0
 websockets==12.0
